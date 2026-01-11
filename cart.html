@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>let's skate — корзина</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Michroma&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="navbar">
+      <div class="brand">let's skate</div>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html#skates" data-tab="skates">Скейты</a>
+        <a class="nav-link" href="index.html#decks" data-tab="decks">Деки</a>
+        <a class="nav-link" href="index.html#grip" data-tab="grip">Шкурки</a>
+        <a class="nav-link" href="index.html#wheels" data-tab="wheels">Колеса</a>
+      </nav>
+      <div class="nav-icons">
+        <a class="icon-btn cart-btn" href="cart.html" aria-label="Корзина">
+          <img src="img/корзина.png" alt="Корзина" />
+          <span class="badge" id="cart-badge">0</span>
+        </a>
+        <a class="icon-btn profile-btn" href="profile.html" aria-label="Профиль">
+          <img src="img/профиль.png" alt="Профиль" />
+        </a>
+      </div>
+    </header>
+
+    <main class="main" id="page-cart">
+      <section class="cart-page">
+        <h2 class="cart-title-main">Корзина</h2>
+        <div class="cart-layout">
+          <div class="cart-left">
+            <div id="cart-list" class="cart-list"></div>
+          </div>
+          <aside class="cart-right">
+            <div class="promo-block">
+              <h3>Промокод</h3>
+              <div class="promo-row">
+                <input id="promo-input" class="promo-input" placeholder="Введите код" maxlength="6" />
+                <button id="promo-apply" class="btn">Применить</button>
+              </div>
+              <div class="promo-note">Код должен быть из 6 символов</div>
+            </div>
+            <div class="order-block">
+              <h3>Ваш заказ</h3>
+              <div class="summary-row">
+                <span>Товары</span>
+                <span id="summary-subtotal"></span>
+              </div>
+              <div class="summary-row">
+                <span>Скидка</span>
+                <span id="summary-discount"></span>
+              </div>
+              <div class="summary-row">
+                <span>Доставка</span>
+                <span id="summary-shipping"></span>
+              </div>
+              <div class="summary-row total">
+                <span>Итого</span>
+                <span id="summary-total"></span>
+              </div>
+              <button id="checkout-btn" class="btn checkout-btn">Перейти к оформлению</button>
+            </div>
+          </aside>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div id="overlay" class="overlay">
+    <div class="overlay-box">
+      <div class="spinner"></div>
+      <div class="overlay-text">Оформляем...</div>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

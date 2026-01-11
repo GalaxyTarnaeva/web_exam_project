@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>let's skate — профиль</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Michroma&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="navbar">
+      <div class="brand">let's skate</div>
+      <nav class="nav-links">
+        <a class="nav-link" href="index.html#skates" data-tab="skates">Скейты</a>
+        <a class="nav-link" href="index.html#decks" data-tab="decks">Деки</a>
+        <a class="nav-link" href="index.html#grip" data-tab="grip">Шкурки</a>
+        <a class="nav-link" href="index.html#wheels" data-tab="wheels">Колеса</a>
+      </nav>
+      <div class="nav-icons">
+        <a class="icon-btn cart-btn" href="cart.html" aria-label="Корзина">
+          <img src="img/корзина.png" alt="Корзина" />
+          <span class="badge" id="cart-badge">0</span>
+        </a>
+        <a class="icon-btn profile-btn" href="profile.html" aria-label="Профиль">
+          <img src="img/профиль.png" alt="Профиль" />
+        </a>
+      </div>
+    </header>
+
+    <main class="main" id="page-profile">
+      <section class="profile-page">
+        <div class="profile-card">
+          <div class="profile-avatar">
+            <img src="img/ава.png" alt="Avatar" />
+          </div>
+          <div class="profile-info">
+            <div class="profile-name">Skater12303</div>
+            <div class="profile-meta">+7(911)456-78-89</div>
+            <div class="profile-meta">skater@gmail.com</div>
+          </div>
+        </div>
+        <div class="orders-block">
+          <h2>Заказы</h2>
+          <div id="orders-list" class="orders-list"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
